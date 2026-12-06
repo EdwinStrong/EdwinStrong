@@ -44,8 +44,8 @@
         <sub><b>FastAPI</b></sub>
       </td>
       <td align="center" width="120">
-        <img src="https://skillicons.dev/icons?i=nestjs" width="48" height="48" alt="NestJS" /><br />
-        <sub><b>NestJS</b></sub>
+        <img src="https://skillicons.dev/icons?i=rust" width="48" height="48" alt="Rust" /><br />
+        <sub><b>Rust</b></sub>
       </td>
       <td align="center" width="120">
         <img src="https://skillicons.dev/icons?i=aws" width="48" height="48" alt="AWS" /><br />
